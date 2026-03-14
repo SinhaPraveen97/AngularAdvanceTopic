@@ -1,0 +1,16 @@
+<h2>RxJS Operators Demo</h2>
+
+<button (click)="useMap()">Map</button>
+<button (click)="useSwitchMap()">SwitchMap</button>
+<button (click)="useMergeMap()">MergeMap</button>
+<button (click)="useConcatMap()">ConcatMap</button>
+
+<button (click)="clear()">Clear</button>
+
+<hr>
+
+<ul>
+  <li *ngFor="let item of result">
+    {{ item }}
+  </li>
+</ul>

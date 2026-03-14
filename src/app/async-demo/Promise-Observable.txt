@@ -1,0 +1,80 @@
+Promise handles a single asynchronous value and resolves once, while Observable handles a stream of values over time
+and supports cancellation and operators.
+
+One-Line Interview Answer
+===========================
+Promise handles a single asynchronous value and executes immediately, while Observable handles a stream of
+values over time and executes only when subscribed, allowing cancellation and powerful operators.
+
+
+Use Promise When:
+===================
+✔ One-time call
+✔ Simple async
+✔ No cancel needed
+
+Example: Login API
+
+
+Use Observable When:
+=====================
+✔ Streams
+✔ Real-time data
+✔ Multiple events
+✔ HTTP polling
+
+Example: WebSocket, Live updates
+
+
+Emit - Sending Data
+Subscribe - Receiving Data
+
+Emit - Send something to listeners
+
+observer.next("Hello"); -- emits this message
+
+
+Subscribe - Whenever data comes, give it to me.
+
+observable.subscribe(data => {
+  console.log(data);
+});
+
+
+Simple Flow
+=============
+Observable ----emit----> Subscriber
+
+
+🔥 1. In Very Simple Words
+🟢 Promise
+
+👉 “I will give you one result in the future.”
+
+🔵 Observable
+
+👉 “I will keep giving you multiple results over time.”
+
+
+🧠 2. Layman Real-Life Example
+🍕 Promise = Food Order
+
+    You order pizza.
+
+    You wait.
+
+    You get pizza once.
+
+    Done.
+
+  One result → finished.
+
+📺 Observable = YouTube Live Stream
+
+    Video keeps coming.
+
+    You can stop anytime.
+
+    It can send many updates.
+
+  Multiple results → until stopped.

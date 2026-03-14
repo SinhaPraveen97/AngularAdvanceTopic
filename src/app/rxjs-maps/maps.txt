@@ -1,0 +1,52 @@
+🟢 map = Change Data
+
+“Take data and convert it.”
+
+Example:
+10 → 100
+
+🔵 switchMap = Switch to New, Cancel Old
+
+“If new request comes, cancel old.”
+
+Example:
+Search typing.
+
+🟠 mergeMap = Run All Together
+
+“Do everything in parallel.”
+
+Example:
+Download many files.
+
+🔴 concatMap = Run One by One
+
+“Wait in line.”
+
+Example:
+Payment queue.
+
+📊 One-Line Rule (Memorize)
+=================================
+Operator	          Rule
+map	                Transform
+switchMap	          Cancel previous
+mergeMap	          Parallel
+concatMap	          Sequential
+
+
+Real-Life Example
+=============
+Search Box
+You type:
+a → an → ang → angu
+
+Which API calls should run?
+
+Operator	            Behaviour
+map	                  Only transforms
+switchMap	            Only last
+mergeMap	            All
+concatMap	            One by one
+
+Search needs → switchMap ✅
